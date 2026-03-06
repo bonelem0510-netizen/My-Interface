@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textVariables"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Avengers "
+        android:textAlignment="center"
+        android:textColor="#2196F3"
+        android:textColorHighlight="#9E2424"
+        android:textColorHint="#15D9C6"
+        android:textCursorDrawable="@android:drawable/arrow_down_float"
+        android:textSize="34sp" />
+
+    <Button
+        android:id="@+id/btnShow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:textColor="#E40909" />
+</LinearLayout>
